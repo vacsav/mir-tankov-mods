@@ -1,5 +1,24 @@
 # CHANGELOG
 
+### Version 65
+
+- 1.47.0.0
+- Updated:  
+  - Hawg_weather.mtmod
+  - shuxue.[R]DamageIndicator_1.0.13.mtmod
+  - aslain.garageclock_1.0.05.mtmod
+  - shuxue.[R]Reticle-Aqua-Ext_1.0.18.mtmod
+  - shuxue.[R]Marker_1.0.19.mtmod
+  - shuxue.[R]Minimap_1.0.13.mtmod
+  - aslain.hangman_3.1.01.mtmod
+  - aslain.modmenu_2.1.19.mtmod
+  - aslain.limpidstickers_3.0.04.mtmod
+  - me.poliroid.pmod_1.81.18.mtmod
+  - net.openwg.common_2.9.1.0000.mtmod
+  - nidin.improved_server_list_1.0.3.mtmod
+- Added:
+  - wotstat.lootbox-open-multiplier_2.0.1.mtmod
+
 ### Version 64
 
 - 1.46.0.0
